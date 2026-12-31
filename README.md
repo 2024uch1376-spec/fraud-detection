@@ -20,5 +20,4 @@ End-to-end fraud detection pipeline built on the Kaggle ULB Credit Card Fraud da
 
 ## How to Run
 1. Download `creditcard.csv` from [Kaggle (`mlg-ulb/creditcardfraud`)](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud).
-2. Install dependencies: `pip install -r requirements.txt`
-3. Open and run `fraud_detection_project.ipynb` in Google Colab or Jupyter.
+2. Open and run `fraud_detection_project.ipynb` in Google Colab or Jupyter.
